@@ -187,6 +187,3 @@ Python Developer | Learning Full Stack Python
 
 ---
 
-## 📜 License
-
-This project is developed for educational and learning purposes.
